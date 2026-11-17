@@ -14,7 +14,7 @@ Two kinds of settings:
 
 Without this DLL every mod still works: it uses its own defaults.
 
-Needs: College Football 27 at the 2026-10-29 or the 2026-10-13 title update (any other version: nothing is installed in the
+Needs: College Football 27 at the 2026-11-17, 2026-10-29 or 2026-10-13 title update (any other version: nothing is installed in the
 game; modsettings.log says why). Mod Manager only (the plugin loads the DLL when you press Launch).
 
 Files: Plugins\ModSettingsPlugin.dll (the loader) + Plugins\ModSettings\ (modsettings.dll, modsettings.ini, plugin.cfg,

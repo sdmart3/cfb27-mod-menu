@@ -38,7 +38,7 @@ Source: modsettings-dll/ (git ${git || 'no commit'}${dirty ? ', with uncommitted
 section 11 = this build), docs/design.md.
 Tests: dll/build.js ${nchecks} self-test checks (json, config, ini, records, guard, patchsafe, both dumps' pins + install + every broken pin) + the load
 test; test/companion-test.js ${cchecks} checks (the page rules, parity with the DLL on the same folder, ms-set.js, ms-check.js vs slots.json).
-Game builds: TU 10-13 (PE 1791226072), TU 10-29 (PE 1792187070). Anything else: the DLL installs nothing (values.json + ini bindings still work).
+Game builds: TU 10-13 (PE 1791226072), TU 10-29 (PE 1792187070), TU 11-17 (PE 1794008698). Anything else: the DLL installs nothing (values.json + ini bindings still work).
 
 Layout (copy Plugins\\ into the Mod Manager folder ONLY through the lab's staging; agents never stage):
   Plugins\\ModSettingsPlugin.dll            the Mod Manager loader (loads modsettings.dll at Launch; settle 30 s)

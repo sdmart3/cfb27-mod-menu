@@ -1,6 +1,6 @@
 # Mod Menu 0.1.1 (beta): a settings tab for every mod
 
-Mod Menu gives every mod its own tab in the game's Settings screen, named after the mod. You describe your mod's options in one JSON file, no code, and players get switches and choices for them in game. Offline play only. It needs College Football 27 at the 2026-10-29 or 2026-10-13 update and the Mod Manager (the plugin loads when you press Launch there). A mod that does not use it is not affected, and your mod keeps working on its own defaults for players who do not have Mod Menu.
+Mod Menu gives every mod its own tab in the game's Settings screen, named after the mod. You describe your mod's options in one JSON file, no code, and players get switches and choices for them in game. Offline play only. It needs College Football 27 at the 2026-11-17 update and the Mod Manager (the plugin loads when you press Launch there). A mod that does not use it is not affected, and your mod keeps working on its own defaults for players who do not have Mod Menu.
 
 ## Install
 
@@ -120,7 +120,7 @@ Without the plugin running you get one Mod Settings tab like this; your mods' ta
 
 ![The plugin is not running](images/plugin-not-running.png)
 
-- **The tab says the plugin is not running:** you did not launch from the Mod Manager, the plugin files are missing, or the game version is not 2026-10-29 / 2026-10-13. `modsettings.log` says which. Close the game, check that `ModSettingsPlugin.dll` and the `ModSettings` folder are inside the Mod Manager's `Plugins` folder, and launch from the Mod Manager again.
+- **The tab says the plugin is not running:** you did not launch from the Mod Manager, the plugin files are missing, or the game version is not 2026-11-17 / 2026-10-29 / 2026-10-13. `modsettings.log` says which. Close the game, check that `ModSettingsPlugin.dll` and the `ModSettings` folder are inside the Mod Manager's `Plugins` folder, and launch from the Mod Manager again.
 - **Your tab is missing:** open `modsettings-status.json` and look under `manifests` then `problems`. Each skipped file is listed with the reason. The validator finds the same errors before you start the game.
 - **A tuning row is greyed:** its text says why ("not available: ..."). The log has a `tuning:` line for every field found and every write.
 - **What a player chose** is in `settings.json`. Delete a key from it to go back to the default.

@@ -38,7 +38,7 @@ Lab: testing/queue/modmenu-tuning-1.json (stage with MODMENU_PKG=modmenu-tuning-
 Source: modsettings-dll/ branch ${run('git', ['-C', REPO, 'rev-parse', '--abbrev-ref', 'HEAD'], REPO)} @ ${run('git', ['-C', REPO, 'log', '-1', '--format=%h %s'], REPO).slice(0, 120)}${run('git', ['-C', REPO, 'status', '--porcelain', '--untracked-files=no'], REPO) ? ' (+ uncommitted changes)' : ''}.
 Tests (offline): dll/build.js ${nchecks} self-test checks, incl. 'tuning' on both dumps (49 each: the dump's own reflection tables, a fake registry
 and instances: found / not available / clamps / two mods on one field / instance replaced / something else writing / a no-access page).
-Game builds: TU 10-13 (PE 1791226072), TU 10-29 (PE 1792187070). Anything else: tuning rows are kept and never written.
+Game builds: TU 10-13 (PE 1791226072), TU 10-29 (PE 1792187070), TU 11-17 (PE 1794008698). Anything else: tuning rows are kept and never written.
 
 Files (md5, sha256, bytes):
 `;

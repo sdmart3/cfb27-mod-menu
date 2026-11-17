@@ -48,7 +48,7 @@ Lab: testing/queue/modmenu-tab-1.json (title screen, no save; stage with node te
 Source: modsettings-dll/ branch ${branch(REPO)} @ ${git(REPO)}; modsettings/ branch ${branch(path.join(ROOT, 'modsettings'))} @ ${git(path.join(ROOT, 'modsettings'))}.
 Tests (offline): dll/build.js ${nchecks} self-test checks (incl. 'tab': 55 checks against fake holders / Variants; both dumps: the settings
 adapter pins, the five swaps, every refusal) + the load test + the samples load; modsettings/test/tab-emu.js ${teLine}; companion-test.js ${cchecks} ok.
-Game builds: TU 10-13 (PE 1791226072), TU 10-29 (PE 1792187070). Anything else: nothing is swapped and the tab shows "plugin is not running".
+Game builds: TU 10-13 (PE 1791226072), TU 10-29 (PE 1792187070), TU 11-17 (PE 1794008698). Anything else: nothing is swapped and the tab shows "plugin is not running".
 
 Layout (the lab copies Plugins\\ into the Mod Manager folder with its stage script; agents never stage):
   Mod Settings Tab (Test).fbmod             the tab (UI file common/ui/fb_node_com/scriptpod.ast only; no save data, no expression file)

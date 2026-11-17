@@ -19,7 +19,7 @@
  * (vt[0x148]) + the native change counter (the pair every native int write uses; wsdata's gameplan-focus write, PROVEN in game). Nothing is kept
  * across calls: every record reference is released before the handler returns to the game.
  *
- * SAFETY. Pinned per build (TU 10-13 = PE 1791226072, TU 10-29 = PE 1792187070; any other build: nothing installed). Function heads (24 bytes)
+ * SAFETY. Pinned per build (TU 10-13 = PE 1791226072, TU 10-29 = PE 1792187070, TU 11-17 = PE 1794008698; any other build: nothing installed). Function heads (24 bytes)
  * must match or nothing installs; each capture site must be a call to its pinned handler, name its flow 0xd0 bytes before the call, and have
  * the pinned 64-byte window hash (patchsafe.h, patch_verify), or that one site is skipped. Code writes go through patchsafe.h (vendored byte
  * for byte from wsdata / Dynasty Hooks: frozen threads, interlocked writes, read-back). Record work runs under a per-thread fault guard
@@ -194,8 +194,9 @@ static int patch_call(unsigned char *site, void *dst_fn, void **tramp_out) {
 /* ------------------------------------------------------------------ pins (one MsBuild per known game build) */
 #include "ms_pins.h"
 /* the running game's Mod Manager game version, by PE timestamp (TU 10-29 = 4338538: the version every queue entry and .fbmod build since
- * 10-29 was stamped with; TU 10-13: not recorded). 0 = unknown: gameVersion pins are not checked */
-static const struct { uint32_t stamp, gamever; } MS_GAMEVER[] = { { 1792187070u, 4338538u } };
+ * 10-29 was stamped with; TU 11-17 = 4340124, tools/game-version.js on the 11-17 install; TU 10-13: not recorded). 0 = unknown:
+ * gameVersion pins are not checked */
+static const struct { uint32_t stamp, gamever; } MS_GAMEVER[] = { { 1792187070u, 4338538u }, { 1794008698u, 4340124u } };
 static uint32_t gamever_of(uint32_t stamp) { for (size_t i = 0; i < sizeof MS_GAMEVER / sizeof *MS_GAMEVER; i++) if (MS_GAMEVER[i].stamp == stamp) return MS_GAMEVER[i].gamever; return 0; }
 static volatile uint32_t g_run_gamever; static volatile LONG g_cfg_force;
 static unsigned char *g_base; static uint64_t g_hdr_base;

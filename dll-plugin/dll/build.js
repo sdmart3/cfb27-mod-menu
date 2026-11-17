@@ -1,13 +1,13 @@
 // build.js: builds modsettings.dll (layer 1) + modsettings-test.exe (the same sources, -DAP_TEST) + loadhost.exe, then runs every test ONCE.
 // Writes ONLY under <this folder>/out. Never touches the Mod Manager folder, the game folder, the saves or another tool's folder.
 // gcc / windres / objdump from PATH (the Strawberry Perl mingw-w64 the other tools build with).
-//   node build.js            regenerate the pins from both known builds' dumps (TU 10-13, TU 10-29), build, test
+//   node build.js            regenerate the pins from every known build's dump (TU 10-13, TU 10-29, TU 11-17), build, test
 //   node build.js --no-test  build only
 'use strict';
 const fs = require('fs'), path = require('path'), cp = require('child_process'), crypto = require('crypto');
 function findRoot(d) { for (let i = 0; i < 6; i++, d = path.dirname(d)) if (fs.existsSync(path.join(d, 'reference'))) return d; throw new Error('reference/ not found above ' + __dirname); }
 const DLL = __dirname, OUT = path.join(DLL, 'out'), ROOT = process.env.MS_ROOT || findRoot(path.resolve(DLL, '..'));
-const DUMPS = [['1013', 'TU 10-13', path.join(ROOT, 'reference/CollegeFB27.memdump-2026-10-13.bin')], ['1029', 'TU 10-29', path.join(ROOT, 'reference/CollegeFB27.memdump-2026-10-29.bin')]];
+const DUMPS = [['1013', 'TU 10-13', path.join(ROOT, 'reference/CollegeFB27.memdump-2026-10-13.bin')], ['1029', 'TU 10-29', path.join(ROOT, 'reference/CollegeFB27.memdump-2026-10-29.bin')], ['1117', 'TU 11-17', path.join(ROOT, 'reference/CollegeFB27.memdump-2026-11-17.bin')]];
 const noTest = process.argv.includes('--no-test');
 fs.mkdirSync(OUT, { recursive: true });
 const logPath = path.join(OUT, 'build.log'); fs.writeFileSync(logPath, '');

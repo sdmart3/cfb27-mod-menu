@@ -1,7 +1,7 @@
 # CFB 27 Mod Menu (Mod Settings)
 
 An in-game Settings tab for every installed mod. A modder writes a small JSON manifest (no code); players get a settings page
-for it, and the DLL applies the choices. Status: **beta 0.1.1 released** (one tab per mod). Download: [releases/latest](https://github.com/sdmart3/cfb27-mod-menu/releases/latest).
+for it, and the DLL applies the choices. Status: **beta 0.1.2** (for the 2026-11-17 game update; one tab per mod). Download: [releases/latest](https://github.com/sdmart3/cfb27-mod-menu/releases/latest).
 
 - `docs/how-to.md`: start here (what each binding does, one example each, joining sections, troubleshooting)
 - `docs/manifest-spec.md`: the manifest format (schema v3)
@@ -135,7 +135,7 @@ Good to know before you publish: your `modid` should be unique (a second mod wit
 No binaries are committed. This repo carries no EA game files either.
 
 - **DLL:** `node dll-plugin/dll/build.js` (needs a C toolchain; the build also reads game memory images for pin generation, which are
-  not included: set `MS_ROOT` to a folder holding `reference/memimage-tu-10-13.bin` and `reference/memimage-tu-10-29.bin`, or use `--no-test`
+  not included: set `MS_ROOT` to a folder holding `reference/CollegeFB27.memdump-2026-10-13.bin`, `-2026-10-29.bin` and `-2026-11-17.bin`, or use `--no-test`
   once `ms_pins.h` is already generated, as it is here).
 - **Plugin loader:** `dll-plugin/plugin/build-plugin.ps1`.
 - **In-game tab (.fbmod):** the built .fbmod is not in git. `tab/src/ui-build-ms.js` edits the player's own installed

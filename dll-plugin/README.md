@@ -50,7 +50,7 @@ node tools/package.js                                  # all of the above once +
 ```
 
 Self-tests (`modsettings-test.exe`): json, config, ini, records (fake dynasty database), guard, patchsafe, and `dump <file>` on BOTH
-reference dumps (TU 10-13, TU 10-29): every pin, the full 4-site install with each window hash as expected, then each broken pin
+reference dumps (TU 10-13, TU 10-29, TU 11-17): every pin, the full 4-site install with each window hash as expected, then each broken pin
 (unknown stamp, the other build's stamp, a changed function head, a redirected call, a renamed thunk, a changed window byte,
 `patch_verify = 0`). `modsettings-test.exe load <dir>` prints what the DLL makes of a folder (the companion test compares it with the
 page).

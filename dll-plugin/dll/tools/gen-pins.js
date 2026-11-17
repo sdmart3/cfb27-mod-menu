@@ -20,6 +20,7 @@ const CAPTURE = ['MetersFlow::RefreshFormResponse', 'MySchoolFlow::MySchoolRefre
 const KNOWN = {
   1791226072: { name: 'TU 10-13', FINDUSER: 0x919d540, ARRCOUNT: 0x37f18a0, DIRTY: 0x8055870 },
   1792187070: { name: 'TU 10-29', FINDUSER: 0x91a34b0, ARRCOUNT: 0x37f40a0, DIRTY: 0x8059580 },
+  1794008698: { name: 'TU 11-17', FINDUSER: 0x91a3510, ARRCOUNT: 0x37f4130, DIRTY: 0x80595e0 },   // the 10-29 ones moved +0x60 / +0x90 / +0x60 (same 24 bytes)
 };
 const WSD_HEADS = {   // the same 24 bytes wsdata pins (a cross-check: both tools must agree on these functions)
   FINDUSER: '40534883ec2080b9d800000000498bd87449488b49784c8b',
