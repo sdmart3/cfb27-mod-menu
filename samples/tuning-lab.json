@@ -3,7 +3,7 @@
   "modid": "tuning-lab",
   "title": "Tuning Lab (Test)",
   "version": "1.0.0",
-  "gameVersion": 4338538,
+  "gameVersion": [4338538, 4340124],
   "about": "Lab manifest for modmenu-tuning-1: one field read live (fumble chance) and one read when a game is set up (base wind).",
   "rows": [
     {

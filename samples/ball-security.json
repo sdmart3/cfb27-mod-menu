@@ -3,7 +3,7 @@
   "modid": "example-ball-security",
   "title": "Ball Security (Example)",
   "version": "1.0.0",
-  "gameVersion": 4338538,
+  "gameVersion": [4338538, 4340124],
   "about": "A small example of the tuning binding. Both rows change the game's own tuning data while the game is running; nothing in your files is edited.",
   "rows": [
     { "type": "header", "label": "Ball security" },
